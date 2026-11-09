@@ -1,0 +1,9 @@
+h5py
+matplotlib
+numpy
+pytorch-lightning==2.4.0
+scikit-image
+scipy
+tensorboard
+torch
+torchvision
